@@ -1,0 +1,8 @@
+{
+  "name": "Fisheye Studio",
+  "id": "1398766396842787",
+  "api": "1.0.0",
+  "main": "plugin-dist/code.js",
+  "ui": "plugin-dist/plugin/index.html",
+  "editorType": ["figma", "figjam"]
+}
